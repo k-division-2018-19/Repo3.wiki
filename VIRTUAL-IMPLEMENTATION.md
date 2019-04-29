@@ -5,4 +5,5 @@
 
 ## SUB-SYSTEM 2: MOVEMENT OF THE ARM
 
+![SUBSYSTEM 2 FLOW CHART](https://user-images.githubusercontent.com/47109483/56910778-fe105f00-6ac8-11e9-8d9d-3bb39dc1d276.JPG)
 
