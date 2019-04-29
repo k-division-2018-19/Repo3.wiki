@@ -4,6 +4,7 @@
 ![SUBSYSTEM 1 FLOWCHART SNIP](https://user-images.githubusercontent.com/47109483/56908120-52184500-6ac3-11e9-9ce2-c99f994e8c8c.JPG)
 
 ## CIRCUIT DIAGRAM
+![ckt final subsyst 1](https://user-images.githubusercontent.com/47109483/56911260-29e01480-6aca-11e9-99cb-530ce0a74402.JPG)
 
 
 ## SUB-SYSTEM 2: MOVEMENT OF THE ARM
