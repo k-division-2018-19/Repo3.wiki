@@ -19,3 +19,4 @@
 ![SUB SYST 3 FLOWCHART](https://user-images.githubusercontent.com/47109483/56910915-4a5b9f00-6ac9-11e9-84a1-155facfa3d3f.JPG)
 
 ## CIRCUIT DIAGRAM
+![ckt final subsyst 1](https://user-images.githubusercontent.com/47109483/56911260-29e01480-6aca-11e9-99cb-530ce0a74402.JPG)
