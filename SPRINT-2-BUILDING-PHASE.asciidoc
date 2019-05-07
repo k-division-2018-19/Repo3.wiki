@@ -2,4 +2,4 @@ Sub system name: Movement of the bot and arm
 
 Fabrication plan: For the movement of bot we have made use of four DC motors and for the movement of base and arm we have used three DC motors. Out of those three , one is used for the movement of base and the other two are used for the movement of arm. Servo motors are used for the movement of the claws. We have made use of acrylic sheets to make the claws and the arms. 
 
-Interaction aspect details: The movement of the bot and arm is controlled by the bluetooth , MIT app
+Interaction aspect details: The movement of the bot and arm is controlled by the bluetooth application which is self built through MIT app. The application consists of the options forward, backward, left and right which is predominantly for bot. The app also consists of the options for movement of both arms. Claw movement is controlled by the options seperately made for them. 
