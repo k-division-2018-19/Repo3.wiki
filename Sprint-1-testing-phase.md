@@ -1,1 +1,2 @@
-# FUNCTIONALITY TEST REPORT
+##  FUNCTIONALITY TEST REPORT
+### We wrote program to control the movement of the servo motors. Once the program was uploaded to Arduino Mega 2560,we checked whether it was working according to our requirement or not. After uploading the program,it was found  that the movement of the servo was appropriate as required to pick the block. Then we fixed acrylic claw  with the servo motor and tested for their interaction. After fixing the claw,it was able to pick the block.
