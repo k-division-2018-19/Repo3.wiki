@@ -1,0 +1,3 @@
+Sub system name: Movement of the bot and arm
+
+Fabrication plan: For the movement of bot we have made use of four DC motors and for the movement of base and arm we have used three DC motors. Out of those three , one is used for the movement of base and the other two are used for the movement of arm. Servo motors are used for the movement of the claws. We have made use of acrylic sheets to make the claws and the arms. 

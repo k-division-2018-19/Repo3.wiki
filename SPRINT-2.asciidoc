@@ -1,2 +1,0 @@
-#MOVEMENT OF BOT AND ARM
-##
