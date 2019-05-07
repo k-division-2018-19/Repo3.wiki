@@ -1,0 +1,2 @@
+# FUNCTIONALITY TEST REPORT
+### After uploading the program to Arduino Mega 2560, it was found that program was working correctly and the actuators were moving accordingly as required by our need statement. When the motors were commanded through the MIT App, they were working appropriately as directed by the app i.e. FORWARD->forward movement,BACKWARD->backward movement,LEFT,RIGHT. For the movement of the arm we have provided separate buttons which were also working appropriately.
