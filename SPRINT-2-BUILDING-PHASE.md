@@ -333,3 +333,5 @@ void armbdown()
 }
 
 ## Built sub system photo
+
+![](https://user-images.githubusercontent.com/46111182/57349807-20fddb80-7179-11e9-8dd9-87d70cacc6cf.jpeg)
